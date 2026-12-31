@@ -1,0 +1,43 @@
+INFINITY SUDAN — PUBLIC LEGAL PAGES
+
+Files:
+- privacy-policy.html
+- terms-of-service.html
+
+IMPORTANT:
+These are publication-ready HTML layouts but NOT ready to publish until every bracketed placeholder is replaced and the statements are checked against the exact commercial release.
+
+Replace at minimum:
+[LEGAL BUSINESS NAME]
+[BUSINESS ADDRESS]
+[SUPPORT EMAIL]
+[WEBSITE URL]
+[PRIVACY POLICY URL]
+[TERMS OF SERVICE URL]
+[COUNTRY / STATE]
+[CITY / COUNTRY]
+
+Recommended deployment:
+1. Purchase/use a domain you control.
+2. Host these two HTML files on your website using HTTPS.
+3. Publish them at stable public URLs, for example:
+   https://YOUR-DOMAIN/privacy-policy
+   https://YOUR-DOMAIN/terms
+4. Test both URLs in a private/incognito browser window. They must open without login.
+5. In Google Cloud Console > Google Auth Platform > Branding, enter the public homepage and privacy policy URL. Add your domain to Authorized domains after domain ownership verification.
+6. Put the terms URL in your app website, installer/readme and customer purchase flow.
+7. Keep a dated copy of each policy version.
+
+APP-SPECIFIC ACCURACY NOTES:
+- The supplied source stores business data locally in the Windows user's application data folder.
+- Google Drive OAuth uses the drive.file scope. The current source stores the OAuth token in a local JSON file.
+- The current backup implementation creates ZIP files without encryption. Do not claim backups are encrypted.
+- Optional Gmail/IMAP monitoring stores mailbox settings in local app settings; the configured mailbox credential is saved locally in the current design.
+- Optional SMS/WhatsApp messaging can send data through the configured messaging provider.
+- Optional bank SMS/notification forwarding is unofficial and must not be described as direct bank verification.
+- Payment status is recorded by the app; the app itself does not move or settle real money.
+- Camera barcode scanning is intended for local scanning; verify the exact release build before making stronger claims.
+- Passwords are stored as salted hashes in the current source; do not claim all stored data is encrypted.
+
+LEGAL REVIEW:
+Have counsel review the policies for the countries where the business is established and where customers are served. The Terms include placeholders for governing law, jurisdiction and liability limits. Do not use the pages as a substitute for legal advice.
